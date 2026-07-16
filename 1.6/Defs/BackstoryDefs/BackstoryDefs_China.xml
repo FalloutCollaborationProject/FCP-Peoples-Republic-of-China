@@ -1264,6 +1264,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Kitchen_Helper</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Kitchen_Helper</identifier>
         <slot>Childhood</slot>
         <title>Kitchen Helper</title>
@@ -1282,6 +1284,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Propaganda_Artist</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Propaganda_Artist</identifier>
         <slot>Childhood</slot>
         <title>Propaganda Poster Artist</title>
@@ -1299,6 +1303,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Radio_Listener</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Radio_Listener</identifier>
         <slot>Childhood</slot>
         <title>Young Radio Listener</title>
@@ -1317,6 +1323,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Air_Raid_Leader</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Air_Raid_Leader</identifier>
         <slot>Childhood</slot>
         <title>Air Raid Drill Leader</title>
@@ -1335,6 +1343,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Market_Runner</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Market_Runner</identifier>
         <slot>Childhood</slot>
         <title>Market Runner</title>
@@ -1352,6 +1362,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Rooftop_Farmer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Rooftop_Farmer</identifier>
         <slot>Childhood</slot>
         <title>Rooftop Farmer</title>
@@ -1369,6 +1381,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Young_Pioneer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Young_Pioneer</identifier>
         <slot>Childhood</slot>
         <title>Red Star Young Pioneer</title>
@@ -1387,6 +1401,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_City_Schoolchild</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_City_Schoolchild</identifier>
         <slot>Childhood</slot>
         <title>City Schoolchild</title>
@@ -1405,6 +1421,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Rooftop_Gardener</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Rooftop_Gardener</identifier>
         <slot>Childhood</slot>
         <title>Rooftop Gardener</title>
@@ -1422,6 +1440,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Street_Performer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Street_Performer</identifier>
         <slot>Childhood</slot>
         <title>Street Performer</title>
@@ -1440,6 +1460,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Market_Helper</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Market_Helper</identifier>
         <slot>Childhood</slot>
         <title>Market Helper</title>
@@ -1457,6 +1479,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Mechanic_Apprentice</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Mechanic_Apprentice</identifier>
         <slot>Childhood</slot>
         <title>Mechanic's Apprentice</title>
@@ -1474,6 +1498,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Bookstore_Reader</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Bookstore_Reader</identifier>
         <slot>Childhood</slot>
         <title>Bookstore Reader</title>
@@ -1491,6 +1517,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Textile_Helper</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Textile_Helper</identifier>
         <slot>Childhood</slot>
         <title>Textile Helper</title>
@@ -1509,6 +1537,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Museum_Explorer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Museum_Explorer</identifier>
         <slot>Childhood</slot>
         <title>Museum Explorer</title>
@@ -1527,6 +1557,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_PRC_Child_Apartment_Helper</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_PRC_Child_Apartment_Helper</identifier>
         <slot>Childhood</slot>
         <title>Apartment Helper</title>
