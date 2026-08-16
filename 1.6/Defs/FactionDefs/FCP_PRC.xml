@@ -184,10 +184,10 @@
                 <options>
 
                 </options>
-                <!-- TODO: Create General Jingwei character -->
-                <!--<characterDefs>
+                <characterDefs>
+                    <li>FCP_Character_PRC_Chairman_Cheng</li>
                     <li>FCP_Character_PRC_General_Jingwei</li>
-                </characterDefs>-->
+                </characterDefs>
                 <characterChance>0.35</characterChance>
             </li>
 

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!--__________ Unique Character Base __________-->
+
+    <PawnKindDef Name="FCP_PRC_UniqueCharacterBase" ParentName="FCP_PRCkindBase" Abstract="True">
+        <showInDebugSpawner>false</showInDebugSpawner>
+        <apparelMoney>9999</apparelMoney>
+        <gearHealthRange>0.7~1.0</gearHealthRange>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <weaponMoney>9999</weaponMoney>
+        <initialWillRange>10~30</initialWillRange>
+        <initialResistanceRange>10~30</initialResistanceRange>
+    </PawnKindDef>
+
+    <!-- Chairman Cheng -->
+
+    <PawnKindDef ParentName="FCP_PRC_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_PRC_Chairman_Cheng</defName>
+        <label>Chairman Cheng</label>
+        <factionLeader>true</factionLeader>
+        <combatPower>160</combatPower>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Jumpsuit_General</li>
+            <li>FCP_Apparel_PRC_Officer_Cap</li>
+        </apparelRequired>
+        <weaponTags>
+            <li>Gun</li>
+        </weaponTags>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_PRC_Chairman_Cheng_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_PRC_Chairman_Cheng</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+    <!-- General Jingwei -->
+
+    <PawnKindDef ParentName="FCP_PRC_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_PRC_General_Jingwei</defName>
+        <label>General Jingwei</label>
+        <combatPower>140</combatPower>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Jumpsuit_General</li>
+            <li>FCP_Apparel_PRC_Ushanka</li>
+        </apparelRequired>
+        <weaponTags>
+            <li>Gun</li>
+        </weaponTags>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_PRC_General_Jingwei_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_PRC_General_Jingwei</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+</Defs>

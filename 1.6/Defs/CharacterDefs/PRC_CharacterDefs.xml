@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!--__________ People's Republic of China __________-->
+
+    <!-- Chairman Cheng -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_PRC_Chairman_Cheng</defName>
+        <pawnKind>FCP_Unique_Pawnkind_PRC_Chairman_Cheng</pawnKind>
+        <faction>FCP_Faction_PRC</faction>
+        <xenotype>Baseliner</xenotype>
+        <roles>
+            <li Class="FCP.Core.CharacterRole_FactionLeader">
+                <seniority>1000</seniority>
+            </li>
+        </roles>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Cheng</firstName>
+                <nickname>Chairman</nickname>
+                <gender>Male</gender>
+                <age>64</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(50, 50, 50)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <skinColorOverride>(225, 193, 154)</skinColorOverride>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Jingwei -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_PRC_General_Jingwei</defName>
+        <pawnKind>FCP_Unique_Pawnkind_PRC_General_Jingwei</pawnKind>
+        <faction>FCP_Faction_PRC</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Jingwei</firstName>
+                <nickname>General</nickname>
+                <gender>Male</gender>
+                <age>53</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(25, 25, 25)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <skinColorOverride>(220, 188, 150)</skinColorOverride>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+</Defs>

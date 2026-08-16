@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!--__________ Named Character Backstories __________-->
+
+    <!-- Chairman Cheng -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_Chairman_Cheng_Child</defName>
+        <identifier>FCP_Backstory_PRC_Chairman_Cheng_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Party Cadre's Son</title>
+        <titleShort>Cadre's Son</titleShort>
+        <description>Raised inside the Party apparatus, memorizing doctrine before he could read a newspaper. Learned early that loyalty was rewarded and doubt was not.</description>
+        <skillGains>
+            <Social>3</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_Chairman_Cheng_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_Chairman_Cheng</defName>
+        <identifier>FCP_Backstory_PRC_Chairman_Cheng</identifier>
+        <slot>Adulthood</slot>
+        <title>Chairman of the People's Liberation Army</title>
+        <titleShort>Chairman</titleShort>
+        <description>Climbed the Politburo through committee work and careful denunciations, inheriting command of the PLA as the Sino-American War ground on. Ordered the push into Alaska and never once visited the front himself.</description>
+        <skillGains>
+            <Social>6</Social>
+            <Intellectual>4</Intellectual>
+            <Shooting>1</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_Chairman_Cheng</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Jingwei -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_General_Jingwei_Child</defName>
+        <identifier>FCP_Backstory_PRC_General_Jingwei_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Garrison Town Boy</title>
+        <titleShort>Garrison Kid</titleShort>
+        <description>Grew up watching troop transports roll through his hometown on the way to the coast. Enlisted the day he was old enough, chasing the discipline his father praised in the soldiers billeted there.</description>
+        <skillGains>
+            <Shooting>2</Shooting>
+            <Social>1</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_General_Jingwei_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_General_Jingwei</defName>
+        <identifier>FCP_Backstory_PRC_General_Jingwei</identifier>
+        <slot>Adulthood</slot>
+        <title>Commander, Anchorage Front</title>
+        <titleShort>General</titleShort>
+        <description>Held the Alaskan line for years against American counterattacks, trading ground for time in a campaign nobody back home would admit was failing. Respected by his own troops, disowned by Beijing when the front finally broke.</description>
+        <skillGains>
+            <Shooting>5</Shooting>
+            <Intellectual>3</Intellectual>
+            <Social>2</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_General_Jingwei</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+</Defs>
