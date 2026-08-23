@@ -32,7 +32,7 @@
         <slot>Adulthood</slot>
         <title>Chairman of the People's Liberation Army</title>
         <titleShort>Chairman</titleShort>
-        <description>Climbed the Politburo through committee work and careful denunciations, inheriting command of the PLA as the Sino-American War ground on. Ordered the push into Alaska and never once visited the front himself.</description>
+        <description>Ruled China through the committee rooms of the Politburo for over a decade before the first shots of the Sino-American War, and kept ruling through all eleven years of it. Ordered the push into Alaska and never once visited the front himself.</description>
         <skillGains>
             <Social>6</Social>
             <Intellectual>4</Intellectual>
@@ -75,9 +75,9 @@
         <defName>FCP_Backstory_PRC_General_Jingwei</defName>
         <identifier>FCP_Backstory_PRC_General_Jingwei</identifier>
         <slot>Adulthood</slot>
-        <title>Commander, Anchorage Front</title>
+        <title>Commander, Anchorage Occupation</title>
         <titleShort>General</titleShort>
-        <description>Held the Alaskan line for years against American counterattacks, trading ground for time in a campaign nobody back home would admit was failing. Respected by his own troops, disowned by Beijing when the front finally broke.</description>
+        <description>Commanded the occupation of Anchorage with a cruelty that kept his own 127th Iron Division as terrified of him as any American ever was. Executed stragglers and prisoners alike to keep the line from breaking, until it broke anyway.</description>
         <skillGains>
             <Shooting>5</Shooting>
             <Intellectual>3</Intellectual>

@@ -9,6 +9,10 @@
         <gearHealthRange>0.7~1.0</gearHealthRange>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <apparelTags>
+            <li>FCP_PRC_Officer</li>
+            <li>FCP_PRC_General</li>
+        </apparelTags>
         <weaponMoney>9999</weaponMoney>
         <initialWillRange>10~30</initialWillRange>
         <initialResistanceRange>10~30</initialResistanceRange>

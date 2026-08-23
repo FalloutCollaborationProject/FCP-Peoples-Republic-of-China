@@ -38,6 +38,10 @@
         <gearHealthRange>0.9~1.0</gearHealthRange>
         <apparelMoney>9999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_PRC_Officer</li>
+            <li>FCP_PRC_General</li>
+        </apparelTags>
         <apparelRequired>
             <li>FCP_Apparel_PRC_Jumpsuit_General</li>
             <li>FCP_Apparel_PRC_Officer_Cap</li>
