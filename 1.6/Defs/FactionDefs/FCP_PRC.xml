@@ -133,7 +133,8 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-
+                    <FCP_Pawnkind_PRC_Soldier>15</FCP_Pawnkind_PRC_Soldier>
+                    <FCP_Pawnkind_PRC_General>1</FCP_Pawnkind_PRC_General>
                 </options>
             </li>
 
@@ -182,7 +183,7 @@
             <li Class="FCP.Core.GroupMakerWithCustomChar">
                 <kindDef>Peaceful</kindDef>
                 <options>
-
+                    <FCP_Pawnkind_PRC_Soldier>10</FCP_Pawnkind_PRC_Soldier>
                 </options>
                 <characterDefs>
                     <li>FCP_Character_PRC_Chairman_Cheng</li>
@@ -204,10 +205,10 @@
                     <FCP_Pawnkind_PRC_Logistics_Officer>1</FCP_Pawnkind_PRC_Logistics_Officer>
                 </traders>
                 <carriers>
-
+                    <FCP_Animal_Brahmin>4</FCP_Animal_Brahmin>
                 </carriers>
                 <guards>
-
+                    <FCP_Pawnkind_PRC_Soldier>3</FCP_Pawnkind_PRC_Soldier>
                 </guards>
             </li>
 
@@ -219,13 +220,13 @@
                     <li>FCP_Caravan_PRC_Captive_Exchange</li>
                 </traderKinds>
                 <traders>
-
+                    <FCP_Pawnkind_PRC_Logistics_Officer>1</FCP_Pawnkind_PRC_Logistics_Officer>
                 </traders>
                 <carriers>
-
+                    <FCP_Animal_Brahmin>3</FCP_Animal_Brahmin>
                 </carriers>
                 <guards>
-
+                    <FCP_Pawnkind_PRC_Soldier>4</FCP_Pawnkind_PRC_Soldier>
                 </guards>
 
             </li>
@@ -235,7 +236,9 @@
             <li>
                 <kindDef>Settlement</kindDef>
                 <options>
-
+                    <FCP_Pawnkind_PRC_Soldier>20</FCP_Pawnkind_PRC_Soldier>
+                    <FCP_Pawnkind_PRC_General>1</FCP_Pawnkind_PRC_General>
+                    <FCP_Pawnkind_PRC_Logistics_Officer>3</FCP_Pawnkind_PRC_Logistics_Officer>
                 </options>
             </li>
         </pawnGroupMakers>
@@ -253,7 +256,7 @@
             <!-- Make them hostile to the United States -->
             <li Class="FCP.Factions.FactionExtension_PermanentlyHostileTo">
                 <hostileFactionDefs>
-                    <li MayRequire="Rick.FCP.USA">FCP_Faction_USA</li>
+                    <li MayRequire="Rick.FCP.UnitedStates">FCP_Faction_USA</li>
                 </hostileFactionDefs>
             </li>
             <!-- Make them unable to use drop pods -->
