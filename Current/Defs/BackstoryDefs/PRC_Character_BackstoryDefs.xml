@@ -93,4 +93,50 @@
         <possessions />
     </BackstoryDef>
 
+    <!-- Captain Zao -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_Captain_Zao_Child</defName>
+        <identifier>FCP_Backstory_PRC_Captain_Zao_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Fishing Village Boy</title>
+        <titleShort>Fisher Boy</titleShort>
+        <description>Grew up mending nets and hauling catch on the coast, reading the weather before reading books. Watched navy ships pass on the horizon and decided early that the sea was where he belonged.</description>
+        <skillGains>
+            <Plants>1</Plants>
+            <Crafting>2</Crafting>
+            <Intellectual>1</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_Captain_Zao_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_PRC_Captain_Zao</defName>
+        <identifier>FCP_Backstory_PRC_Captain_Zao</identifier>
+        <slot>Adulthood</slot>
+        <title>Captain of the Yangtze-093</title>
+        <titleShort>Captain</titleShort>
+        <description>Commands the nuclear submarine Yangtze-093, sent to lie silent off the American coast and wait for orders. A courteous, patient officer who cares more for his crew than for the Party's speeches, and who would much rather bring every one of them home than fire the missiles in his hold.</description>
+        <skillGains>
+            <Intellectual>5</Intellectual>
+            <Social>3</Social>
+            <Shooting>2</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_PRC_Captain_Zao</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
 </Defs>

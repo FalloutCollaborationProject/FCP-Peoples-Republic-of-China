@@ -30,7 +30,8 @@
             <li>FCP_Apparel_PRC_Officer_Cap</li>
         </apparelRequired>
         <weaponTags>
-            <li>Gun</li>
+            <li>Autopistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -55,7 +56,8 @@
             <li>FCP_Apparel_PRC_Ushanka</li>
         </apparelRequired>
         <weaponTags>
-            <li>Gun</li>
+            <li>Autopistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -64,6 +66,35 @@
                 </categoriesChildhood>
                 <categoriesAdulthood>
                     <li>FCP_Backstory_PRC_General_Jingwei</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+    <!-- Captain Zao -->
+
+    <PawnKindDef ParentName="FCP_PRC_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_PRC_Captain_Zao</defName>
+        <label>Captain Zao</label>
+        <combatPower>100</combatPower>
+        <apparelTags Inherit="False">
+            <li>FCP_PRC_Navy</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Submariner</li>
+            <li>FCP_Apparel_PRC_Naval_Cap</li>
+        </apparelRequired>
+        <weaponTags>
+            <li>Autopistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+        </weaponTags>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_PRC_Captain_Zao_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_PRC_Captain_Zao</li>
                 </categoriesAdulthood>
             </li>
         </backstoryFiltersOverride>

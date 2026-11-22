@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<!--__________ People's Republic of China Enlistment __________-->
+
+	<FCP_PRC_Enlist_Letter_Title>Comrade</FCP_PRC_Enlist_Letter_Title>
+	<FCP_PRC_Enlist_Letter_Label>People's Liberation Army</FCP_PRC_Enlist_Letter_Label>
+	<FCP_PRC_Enlist_Button_Label>Enlist with the PLA</FCP_PRC_Enlist_Button_Label>
+	<FCP_PRC_Enlist_Button_Desc>Join the People's Liberation Army and serve the People's Republic. The work is hard and the Party is always watching, but loyal comrades are rewarded.</FCP_PRC_Enlist_Button_Desc>
+	<FCP_PRC_Enlist_Requrements_Not_Satisfied>The Party does not trust you yet. Improve your standing with the People's Republic first.</FCP_PRC_Enlist_Requrements_Not_Satisfied>
+	<FCP_PRC_Enlisted_To_Hostile_Faction>{0} won't enlist with a faction your colony is at war with.</FCP_PRC_Enlisted_To_Hostile_Faction>
+	<FCP_PRC_Enlisted_With_Key>Enlisted with the PLA</FCP_PRC_Enlisted_With_Key>
+
+	<!-- Missions -->
+
+	<FCP_PRC_Missions_Label>Party Directives</FCP_PRC_Missions_Label>
+	<FCP_PRC_Missions_Desc>Carry out directives from the Party and collect your reward once they are complete.</FCP_PRC_Missions_Desc>
+	<FCP_PRC_Menu_Missions_Desc>Directives issued by the Party.</FCP_PRC_Menu_Missions_Desc>
+	<FCP_PRC_Menu_Missions_Select_Quest>Select a Directive</FCP_PRC_Menu_Missions_Select_Quest>
+	<FCP_PRC_Menu_Missions_Start_Quest>Accept</FCP_PRC_Menu_Missions_Start_Quest>
+	<FCP_PRC_Menu_Missions_Collect_Bounty>Collect Reward</FCP_PRC_Menu_Missions_Collect_Bounty>
+
+	<!-- Salary -->
+
+	<FCP_PRC_Salary_Label>State Stipend</FCP_PRC_Salary_Label>
+	<FCP_PRC_Salary_Desc>A regular stipend in yuan, paid by the state to those who serve it.</FCP_PRC_Salary_Desc>
+
+	<!-- Storage -->
+
+	<FCP_PRC_Storage_Label>State Warehouse</FCP_PRC_Storage_Label>
+	<FCP_PRC_Storage_Desc>Store and withdraw goods from a PLA supply warehouse.</FCP_PRC_Storage_Desc>
+
+	<!-- Work Options -->
+
+	<FCP_PRC_Hospital_Label>Military Hospital</FCP_PRC_Hospital_Label>
+	<FCP_PRC_Hospital_Desc>Send caravan members to a PLA military hospital, where army doctors treat their wounds and help them recover from disease.</FCP_PRC_Hospital_Desc>
+	<FCP_PRC_Medical_Training_Label>Field Medic Training</FCP_PRC_Medical_Training_Label>
+	<FCP_PRC_Medical_Training_Desc>Learn battlefield medicine from PLA field medics. Builds Medicine skill over time.</FCP_PRC_Medical_Training_Desc>
+	<FCP_PRC_Shooting_Training_Label>Marksmanship Drills</FCP_PRC_Shooting_Training_Label>
+	<FCP_PRC_Shooting_Training_Desc>Drill with PLA riflemen until every shot counts. Builds Shooting skill over time.</FCP_PRC_Shooting_Training_Desc>
+	<FCP_PRC_Survival_Training_Label>Labor Brigade</FCP_PRC_Survival_Training_Label>
+	<FCP_PRC_Survival_Training_Desc>Work alongside a PLA labor brigade, building, cooking, crafting and farming for the collective. Builds Construction, Cooking, Crafting and Plants skill over time.</FCP_PRC_Survival_Training_Desc>
+
+	<!-- Turn In -->
+
+	<FCP_PRC_Turn_In_Label>Report Spies</FCP_PRC_Turn_In_Label>
+	<FCP_PRC_Turn_In_Desc>Hand captured enemy agents over to state security for a reward.</FCP_PRC_Turn_In_Desc>
+	<FCP_PRC_Turn_In_Trader_Name>State Security Bureau</FCP_PRC_Turn_In_Trader_Name>
+
+	<!-- Resign -->
+
+	<FCP_PRC_Resign_Menu_Text>Resigning ends your service to the People's Republic immediately. Are you sure?</FCP_PRC_Resign_Menu_Text>
+	<FCP_PRC_Resign_Letter_Title>Dismissed from Service</FCP_PRC_Resign_Letter_Title>
+	<FCP_PRC_Resign_Letter_Label>People's Liberation Army</FCP_PRC_Resign_Letter_Label>
+	<FCP_PRC_Resign_Button_Label>Resign</FCP_PRC_Resign_Button_Label>
+	<FCP_PRC_Resign_Button_Desc>Leave the service of the People's Republic. The Party will remember it.</FCP_PRC_Resign_Button_Desc>
+
+	<!-- Kicked Out -->
+
+	<FCP_PRC_Kick_Out_Letter_Title>Expelled</FCP_PRC_Kick_Out_Letter_Title>
+	<FCP_PRC_Kick_Out_Label_Title>People's Liberation Army</FCP_PRC_Kick_Out_Label_Title>
+
+	<!-- Reinforcements -->
+
+	<FCP_PRC_Reinforcements_Button_Label>Call for Comrades</FCP_PRC_Reinforcements_Button_Label>
+	<FCP_PRC_Reinforcements_Button_Desc>Call in a PLA squad to help against a nearby threat, at a cost to your standing.</FCP_PRC_Reinforcements_Button_Desc>
+
+</LanguageData>

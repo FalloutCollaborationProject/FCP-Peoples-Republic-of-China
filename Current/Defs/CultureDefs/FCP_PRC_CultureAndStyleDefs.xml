@@ -21,7 +21,7 @@
         <allowedPlaceTags>
             <li>OriginSpacer</li>
         </allowedPlaceTags>
-        <iconPath>World_Icon/PRC_Icon/FCP_PRC_World_Icon</iconPath>
+        <iconPath>World/WorldObjects/Expanding/Town</iconPath>
         <styleItemTags>
             <li>
                 <tag>Urban</tag>
@@ -66,7 +66,7 @@
     <StyleCategoryDef>
         <defName>FCP_Style_Chinese</defName>
         <label>Chinese</label>
-        <iconPath>World_Icon/PRC_Icon/FCP_PRC_World_Icon</iconPath>
+        <iconPath>World/WorldObjects/Expanding/Town</iconPath>
         <ritualVisualEffectDef>Rustic</ritualVisualEffectDef>
         <thingDefStyles>
         </thingDefStyles>

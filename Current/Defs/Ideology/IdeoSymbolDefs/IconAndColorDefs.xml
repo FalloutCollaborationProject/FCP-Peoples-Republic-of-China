@@ -3,7 +3,7 @@
 
     <IdeoIconDef>
         <defName>FCP_Icon_PRC</defName>
-        <iconPath>World_Icon/PRC_Icon/FCP_PRC_World_Icon</iconPath>
+        <iconPath>World/WorldObjects/Expanding/Town</iconPath>
         <cultures>
             <li>FCP_Culture_PRC_Chinese</li>
         </cultures>

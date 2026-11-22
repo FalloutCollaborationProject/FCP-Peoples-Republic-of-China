@@ -24,11 +24,12 @@
         <pawnsPlural>Chinese</pawnsPlural>
         <categoryTag>Outlander</categoryTag>
         <settlementGenerationWeight>1</settlementGenerationWeight>
-        <requiredCountAtGameStart>1</requiredCountAtGameStart>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Supreme Leader</leaderTitle>
-        <factionIconPath>World_Icon/PRC_Icon/FCP_PRC_World_Icon</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
         <techLevel>Industrial</techLevel>
         <fixedName>People's Republic of China</fixedName>
         <settlementNameMaker>FCP_Namer_Settlement_PRC</settlementNameMaker>
@@ -147,20 +148,8 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-
-                </options>
-            </li>
-
-            <!-- PLA Alaskan Squad -->
-
-            <li>
-                <!-- Distance fights, Alaskan troopers -->
-                <kindDef>Combat</kindDef>
-                <disallowedStrategies>
-                    <li>EmergeFromWater</li>
-                </disallowedStrategies>
-                <options>
-
+                    <FCP_Pawnkind_PRC_Marine>15</FCP_Pawnkind_PRC_Marine>
+                    <FCP_Pawnkind_PRC_General>1</FCP_Pawnkind_PRC_General>
                 </options>
             </li>
 
@@ -173,7 +162,7 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-
+                    <FCP_Pawnkind_PRC_Crimson_Dragoon>10</FCP_Pawnkind_PRC_Crimson_Dragoon>
                     <FCP_Pawnkind_PRC_General>1</FCP_Pawnkind_PRC_General>
                 </options>
             </li>
@@ -188,6 +177,7 @@
                 <characterDefs>
                     <li>FCP_Character_PRC_Chairman_Cheng</li>
                     <li>FCP_Character_PRC_General_Jingwei</li>
+                    <li>FCP_Character_PRC_Captain_Zao</li>
                 </characterDefs>
                 <characterChance>0.35</characterChance>
             </li>
@@ -253,6 +243,34 @@
             <li Class="FCP.Currencies.CurrencyReplacement">
                 <currency>FCP_Currency_PRC_Yuan</currency>
             </li>
+            <!-- Settlement placement -->
+            <li Class="FCP.Factions.FactionExtension_SettlementControl">
+                <allowedBiomes>
+                    <li>TemperateForest</li>
+                    <li>TemperateSwamp</li>
+                    <li>BorealForest</li>
+                    <li>ColdBog</li>
+                    <li>Tundra</li>
+                    <li>AridShrubland</li>
+                    <li>Desert</li>
+                    <li>TropicalRainforest</li>
+                    <li>TropicalSwamp</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Grasslands</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Glowforest</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Scarlands</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheDivide</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheMire</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_ZionCanyon</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheBoneyard</li>
+                </allowedBiomes>
+                <preferredBiomes>
+                    <li>TemperateForest</li>
+                    <li>TemperateSwamp</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Grasslands</li>
+                </preferredBiomes>
+                <clustered>true</clustered>
+                <clusterRadius>30</clusterRadius>
+            </li>
             <!-- Make them hostile to the United States -->
             <li Class="FCP.Factions.FactionExtension_PermanentlyHostileTo">
                 <hostileFactionDefs>
@@ -281,7 +299,7 @@
                     </li>
                     <li>
                         <preceptDef>IdeoRole_Moralist</preceptDef>
-                        <newName>Abassador</newName>
+                        <newName>Ambassador</newName>
                         <disableApparelRequirements>true</disableApparelRequirements>
                         <!--<apparelRequirementsOverride></apparelRequirementsOverride>-->
                     </li>

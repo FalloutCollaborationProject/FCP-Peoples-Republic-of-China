@@ -47,6 +47,9 @@
 
             <li Class="StockGenerator_Category">
                 <categoryDef>Apparel</categoryDef>
+                <excludedCategories>
+                    <li MayRequire="Rick.FCP.Institute">FCP_Institute_Apparel</li>
+                </excludedCategories>
                 <thingDefCountRange>6~10</thingDefCountRange>
                 <countRange>1~2</countRange>
             </li>
@@ -148,6 +151,9 @@
 
             <li Class="StockGenerator_Category">
                 <categoryDef>Apparel</categoryDef>
+                <excludedCategories>
+                    <li MayRequire="Rick.FCP.Institute">FCP_Institute_Apparel</li>
+                </excludedCategories>
                 <thingDefCountRange>4~8</thingDefCountRange>
                 <countRange>1~2</countRange>
             </li>

@@ -20,7 +20,7 @@
         <enlistButtonDescKey>FCP_PRC_Enlist_Button_Desc</enlistButtonDescKey>
         <enlistRequrementsNotSatisfiedKey>FCP_PRC_Enlist_Requrements_Not_Satisfied</enlistRequrementsNotSatisfiedKey>
         <enlistedToHostileFactionKey>FCP_PRC_Enlisted_To_Hostile_Faction</enlistedToHostileFactionKey>
-        <enlistButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Enlist</enlistButtonIconTexPath>
+        <enlistButtonIconTexPath>UI/Buttons/MainButtons/Factions</enlistButtonIconTexPath>
         <enlistedSoundDef>FCP_Sound_Card_Use</enlistedSoundDef>
         <enlistedWithKey>FCP_PRC_Enlisted_With_Key</enlistedWithKey>
 
@@ -29,8 +29,8 @@
         <missionsAreEnabled>true</missionsAreEnabled>
         <missionsLabelKey>FCP_PRC_Missions_Label</missionsLabelKey>
         <missionsDescKey>FCP_PRC_Missions_Desc</missionsDescKey>
-        <missionsButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Missions</missionsButtonIconTexPath>
-        <missionsBackgroundMenuTexPath>Things/UI/Enlisted/FCP_PRC_Missions</missionsBackgroundMenuTexPath>
+        <missionsButtonIconTexPath>UI/Buttons/MainButtons/History</missionsButtonIconTexPath>
+        <missionsBackgroundMenuTexPath>UI/Buttons/MainButtons/History</missionsBackgroundMenuTexPath>
         <missionsMenuDescriptionKey>FCP_PRC_Menu_Missions_Desc</missionsMenuDescriptionKey>
         <missionsMenuSelectQuestKey>FCP_PRC_Menu_Missions_Select_Quest</missionsMenuSelectQuestKey>
         <missionsMenuStartQuestKey>FCP_PRC_Menu_Missions_Start_Quest</missionsMenuStartQuestKey>
@@ -43,7 +43,7 @@
         <salaryDef>FCP_Currency_PRC_Yuan</salaryDef>
         <salaryLabelKey>FCP_PRC_Salary_Label</salaryLabelKey>
         <salaryDescKey>FCP_PRC_Salary_Desc</salaryDescKey>
-        <salaryButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Salary</salaryButtonIconTexPath>
+        <salaryButtonIconTexPath>Things/Items/Currencies/FCP_Chinese_Yuan_Currency/FCP_Chinese_Yuan_Currency_c</salaryButtonIconTexPath>
         <salaryRange>12000~25000</salaryRange>
         <salaryPeriodDays>14</salaryPeriodDays>
 
@@ -54,7 +54,7 @@
         <storageIsEnabled>true</storageIsEnabled>
         <storageLabelKey>FCP_PRC_Storage_Label</storageLabelKey>
         <storageDescKey>FCP_PRC_Storage_Desc</storageDescKey>
-        <storageButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Storage</storageButtonIconTexPath>
+        <storageButtonIconTexPath>UI/Icons/ThingCategories/ResourcesRaw</storageButtonIconTexPath>
 
         <!-- Work Options -->
 
@@ -63,7 +63,7 @@
             <li>
                 <workLabelKey>FCP_PRC_Hospital_Label</workLabelKey>
                 <workDescKey>FCP_PRC_Hospital_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Hospital</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/ThingCategories/Medicine</workButtonIconTexPath>
                 <additionalRestFall>0.25</additionalRestFall>
                 <tendCaravanMembersEveryTicks>600</tendCaravanMembersEveryTicks>
                 <medicinesToTend>
@@ -74,7 +74,7 @@
             <li>
                 <workLabelKey>FCP_PRC_Medical_Training_Label</workLabelKey>
                 <workDescKey>FCP_PRC_Medical_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Training_Care</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/Trainables/Rescue</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Medicine>300</Medicine>
                 </experienceGainsPerHour>
@@ -83,7 +83,7 @@
             <li>
                 <workLabelKey>FCP_PRC_Shooting_Training_Label</workLabelKey>
                 <workDescKey>FCP_PRC_Shooting_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Training_Combat</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/PawnHostility</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Shooting>300</Shooting>
                 </experienceGainsPerHour>
@@ -92,7 +92,7 @@
             <li>
                 <workLabelKey>FCP_PRC_Survival_Training_Label</workLabelKey>
                 <workDescKey>FCP_PRC_Survival_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Survival_Training</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/ThingCategories/PlantFoodRaw</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Construction>400</Construction>
                     <Cooking>400</Cooking>
@@ -108,7 +108,7 @@
         <turnInIsEnabled>true</turnInIsEnabled>
         <turnInLabelKey>FCP_PRC_Turn_In_Label</turnInLabelKey>
         <turnInDescKey>FCP_PRC_Turn_In_Desc</turnInDescKey>
-        <turnInButtonIconTexPath>Things/UI/Enlisted/FCP_Turn_In</turnInButtonIconTexPath>
+        <turnInButtonIconTexPath>UI/Issues/SlaveTrading</turnInButtonIconTexPath>
         <turnInTraderKind>FCP_Caravan_PRC_Prisoner_Exchange</turnInTraderKind>
         <turnInThought>FCP_PRC_Turned_In_A_Spy</turnInThought>
         <turnInRefreshSilverInDays>7</turnInRefreshSilverInDays>
@@ -126,7 +126,7 @@
         <resignLetterLabelKey>FCP_PRC_Resign_Letter_Label</resignLetterLabelKey>
         <resignButtonLabelKey>FCP_PRC_Resign_Button_Label</resignButtonLabelKey>
         <resignButtonDescKey>FCP_PRC_Resign_Button_Desc</resignButtonDescKey>
-        <resignButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Resign</resignButtonIconTexPath>
+        <resignButtonIconTexPath>UI/Designators/Cancel</resignButtonIconTexPath>
 
         <!-- Kicked Out Options -->
 
@@ -138,7 +138,7 @@
         <reinforcementsAreEnabled>true</reinforcementsAreEnabled>
         <reinforcementsButtonLabelKey>FCP_PRC_Reinforcements_Button_Label</reinforcementsButtonLabelKey>
         <reinforcementsButtonDescKey>FCP_PRC_Reinforcements_Button_Desc</reinforcementsButtonDescKey>
-        <reinforcementsButtonIconTexPath>Things/UI/Enlisted/FCP_PRC_Call_Reinforcements</reinforcementsButtonIconTexPath>
+        <reinforcementsButtonIconTexPath>UI/Commands/Draft</reinforcementsButtonIconTexPath>
         <reinforcementCallGoodwillCost>-5</reinforcementCallGoodwillCost>
         <reinforcementCallCooldownTicks>50000</reinforcementCallCooldownTicks>
         <reinforcementOptions>

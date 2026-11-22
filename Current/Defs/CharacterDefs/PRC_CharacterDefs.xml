@@ -17,7 +17,7 @@
         </roles>
         <definitions>
             <li Class="FCP.Core.CharacterStoryDefinition">
-                <firstName>Cheng</firstName>
+                <lastName>Cheng</lastName>
                 <nickname>Chairman</nickname>
                 <gender>Male</gender>
                 <age>64</age>
@@ -52,6 +52,31 @@
                 <hairDef>FCP_Hair_Clean_Cut</hairDef>
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(220, 188, 150)</skinColorOverride>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Captain Zao -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_PRC_Captain_Zao</defName>
+        <pawnKind>FCP_Unique_Pawnkind_PRC_Captain_Zao</pawnKind>
+        <faction>FCP_Faction_PRC</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Zao</lastName>
+                <nickname>Captain Zao</nickname>
+                <gender>Male</gender>
+                <age>47</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(30, 28, 26)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <skinColorOverride>(222, 190, 152)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
             </li>

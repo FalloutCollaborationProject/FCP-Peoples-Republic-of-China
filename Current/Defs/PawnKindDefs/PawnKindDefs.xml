@@ -39,18 +39,77 @@
         <label>PLA soldier</label>
         <labelPlural>PLA soldiers</labelPlural>
         <combatPower>45</combatPower>
+        <apparelMoney>9999</apparelMoney>
         <apparelTags>
             <li>FCP_PRC_Soldier</li>
             <li>FCP_PRC_Military</li>
         </apparelTags>
+        <weaponMoney>500~800</weaponMoney>
         <weaponTags>
-            <li>Gun</li>
+            <li>AssaultRifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
         </weaponTags>
         <requiredWorkTags>
             <li>Violent</li>
         </requiredWorkTags>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
+    </PawnKindDef>
+
+    <!--_____ PLA Marine _____-->
+
+    <PawnKindDef ParentName="FCP_PRCkindBase">
+        <defName>FCP_Pawnkind_PRC_Marine</defName>
+        <label>PLA marine</label>
+        <labelPlural>PLA marines</labelPlural>
+        <combatPower>55</combatPower>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Submariner</li>
+            <li>FCP_Apparel_PRC_Naval_Cap</li>
+        </apparelRequired>
+        <apparelTags>
+            <li>FCP_PRC_Navy</li>
+        </apparelTags>
+        <weaponMoney>500~800</weaponMoney>
+        <weaponTags>
+            <li>AssaultRifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
+        </weaponTags>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>12~19</initialResistanceRange>
+    </PawnKindDef>
+
+    <!--_____ Crimson Dragoon _____-->
+
+    <PawnKindDef ParentName="FCP_PRCkindBase">
+        <defName>FCP_Pawnkind_PRC_Crimson_Dragoon</defName>
+        <label>Crimson Dragoon</label>
+        <labelPlural>Crimson Dragoons</labelPlural>
+        <combatPower>110</combatPower>
+        <itemQuality>Good</itemQuality>
+        <gearHealthRange>0.9~1.0</gearHealthRange>
+        <apparelMoney>9999</apparelMoney>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Stealth_Suit</li>
+            <li>FCP_Apparel_PRC_Stealth_Helmet</li>
+        </apparelRequired>
+        <apparelTags>
+            <li>FCP_PRC_Special_Forces</li>
+        </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <weaponMoney>9999</weaponMoney>
+        <weaponTags>
+            <li>AssaultRifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
+        </weaponTags>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <initialWillRange>4~6</initialWillRange>
+        <initialResistanceRange>25~35</initialResistanceRange>
     </PawnKindDef>
 
     <!--_____ General _____-->
@@ -74,7 +133,8 @@
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>Gun</li>
+            <li>Autopistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
         </weaponTags>
         <initialWillRange>3~5</initialWillRange>
         <initialResistanceRange>19~30</initialResistanceRange>
@@ -91,13 +151,18 @@
         <gearHealthRange>0.8~1.0</gearHealthRange>
         <apparelMoney>500~800</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelRequired>
+            <li>FCP_Apparel_PRC_Jumpsuit</li>
+            <li>FCP_Apparel_PRC_Army_Cap</li>
+        </apparelRequired>
         <apparelTags>
-            <li>FCP_PRC_Casual</li>
+            <li>FCP_PRC_Military</li>
         </apparelTags>
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>200~400</weaponMoney>
         <weaponTags>
-            <li>Gun</li>
+            <li>Autopistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
         </weaponTags>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>

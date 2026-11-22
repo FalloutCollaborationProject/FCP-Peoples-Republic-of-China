@@ -56,6 +56,9 @@
 			<li Class="FCP.Core.CompProperties_LabelColored">
 				<rarity>Common</rarity>
 			</li>
+			<li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+				<avoidBelowTempC>0</avoidBelowTempC>
+			</li>
 		</comps>
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
@@ -174,8 +177,8 @@
 				<rarity>Common</rarity>
 			</li>
 			<li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
-				<forceBelowTempC>4</forceBelowTempC>
-				<avoidAboveTempC>5</avoidAboveTempC>
+				<forceBelowTempC>0</forceBelowTempC>
+				<avoidAboveTempC>0</avoidAboveTempC>
 			</li>
 		</comps>
 		<tradeTags>
