@@ -39,15 +39,15 @@
         <label>PLA soldier</label>
         <labelPlural>PLA soldiers</labelPlural>
         <combatPower>45</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_PRC_Soldier</li>
             <li>FCP_PRC_Military</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>500~800</weaponMoney>
         <weaponTags>
-            <li>AssaultRifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Assault_Rifle</li>
         </weaponTags>
         <requiredWorkTags>
             <li>Violent</li>
@@ -72,8 +72,7 @@
         </apparelTags>
         <weaponMoney>500~800</weaponMoney>
         <weaponTags>
-            <li>AssaultRifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Assault_Rifle</li>
         </weaponTags>
         <requiredWorkTags>
             <li>Violent</li>
@@ -102,8 +101,7 @@
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>AssaultRifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Assault_Rifle</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Assault_Rifle</li>
         </weaponTags>
         <requiredWorkTags>
             <li>Violent</li>
@@ -120,7 +118,7 @@
         <labelPlural>PRC Generals</labelPlural>
         <combatPower>90</combatPower>
         <gearHealthRange>0.9~1.0</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <apparelTags>
             <li>FCP_PRC_Officer</li>
@@ -128,13 +126,11 @@
         </apparelTags>
         <apparelRequired>
             <li>FCP_Apparel_PRC_Jumpsuit_General</li>
-            <li>FCP_Apparel_PRC_Officer_Cap</li>
         </apparelRequired>
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>Autopistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Pistol</li>
         </weaponTags>
         <initialWillRange>3~5</initialWillRange>
         <initialResistanceRange>19~30</initialResistanceRange>
@@ -149,20 +145,15 @@
         <trader>true</trader>
         <combatPower>50</combatPower>
         <gearHealthRange>0.8~1.0</gearHealthRange>
-        <apparelMoney>500~800</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelRequired>
-            <li>FCP_Apparel_PRC_Jumpsuit</li>
-            <li>FCP_Apparel_PRC_Army_Cap</li>
-        </apparelRequired>
         <apparelTags>
-            <li>FCP_PRC_Military</li>
+            <li>FCP_PRC_Soldier</li>
         </apparelTags>
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>200~400</weaponMoney>
         <weaponTags>
-            <li>Autopistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Pistol</li>
         </weaponTags>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>

@@ -19,7 +19,7 @@
         <slot>Adulthood</slot>
         <title>Power Plant Technician</title>
         <titleShort>Technician</titleShort>
-        <description>Maintained the city’s reactors and generators, keeping the lights on during blackouts and air raids. Skilled in electrical repairs and crisis management.</description>
+        <description>Kept the city's generators running through blackouts and air raids. Worked a lot of double shifts.</description>
         <skillGains>
             <Construction>2</Construction>
             <Intellectual>2</Intellectual>
@@ -42,7 +42,7 @@
         <slot>Adulthood</slot>
         <title>Theater Performer</title>
         <titleShort>Performer</titleShort>
-        <description>Acted in patriotic plays and operas, entertaining citizens and soldiers alike. Developed a flair for drama and a talent for inspiring hope in dark times.</description>
+        <description>Sang in patriotic operas for factory workers and soldiers on leave. Knows how to fill a hall.</description>
         <skillGains>
             <Artistic>3</Artistic>
             <Social>2</Social>
@@ -65,7 +65,7 @@
         <slot>Adulthood</slot>
         <title>Street Mechanic</title>
         <titleShort>Mechanic</titleShort>
-        <description>Repaired bicycles, scooters, and delivery trucks for neighbors and local businesses. Learned resourcefulness and the art of improvisation with limited parts.</description>
+        <description>Fixed bicycles, scooters and delivery trucks with whatever parts could be found. Rarely found the right ones.</description>
         <skillGains>
             <Construction>3</Construction>
             <Intellectual>1</Intellectual>
@@ -88,7 +88,7 @@
         <slot>Adulthood</slot>
         <title>Public Bath Attendant</title>
         <titleShort>Bath Attendant</titleShort>
-        <description>Kept the city’s public baths clean and welcoming, offering comfort and community in troubled times. Learned the value of hygiene and friendly conversation.</description>
+        <description>Ran the neighborhood bathhouse. Heard every piece of gossip in the district while handing out towels.</description>
         <skillGains>
             <Social>2</Social>
             <Construction>1</Construction>
@@ -111,7 +111,7 @@
         <slot>Adulthood</slot>
         <title>Street Musician</title>
         <titleShort>Musician</titleShort>
-        <description>Played patriotic songs and folk tunes in city squares, lifting spirits and spreading hope. Developed musical talent and a strong sense of community.</description>
+        <description>Played folk songs and Party anthems on an erhu in the city squares for loose change.</description>
         <skillGains>
             <Artistic>3</Artistic>
             <Social>1</Social>
@@ -134,7 +134,7 @@
         <slot>Adulthood</slot>
         <title>Tram Operator</title>
         <titleShort>Tram Operator</titleShort>
-        <description>Operated city trams, transporting workers and families through busy streets and blackout drills. Learned punctuality, patience, and the importance of keeping the city moving.</description>
+        <description>Drove a city tram through rush hours and blackout drills. Never late, even with the sirens going.</description>
         <skillGains>
             <Intellectual>2</Intellectual>
             <Social>2</Social>
@@ -157,7 +157,7 @@
         <slot>Adulthood</slot>
         <title>City Librarian</title>
         <titleShort>Librarian</titleShort>
-        <description>Managed a local library, helping citizens find information and escape into stories. Developed a love for learning and a talent for organization.</description>
+        <description>Ran a small district library. Knew which books had been pulled from the shelves and why.</description>
         <skillGains>
             <Intellectual>3</Intellectual>
             <Social>1</Social>
@@ -180,7 +180,7 @@
         <slot>Adulthood</slot>
         <title>Neighborhood Tailor</title>
         <titleShort>Tailor</titleShort>
-        <description>Sewed and mended clothes for neighbors and local shops, making do with limited materials. Developed creativity and skill in handiwork.</description>
+        <description>Sewed and mended clothes for the neighborhood. With cloth rationed, every scrap got used twice.</description>
         <skillGains>
             <Artistic>2</Artistic>
             <Construction>1</Construction>
@@ -203,7 +203,7 @@
         <slot>Adulthood</slot>
         <title>Bookstore Clerk</title>
         <titleShort>Bookstore Clerk</titleShort>
-        <description>Worked at a city bookstore, recommending novels and educational texts to customers. Developed strong communication skills and a love for literature.</description>
+        <description>Worked the counter at a city bookstore, selling textbooks and the novels the Party approved of.</description>
         <skillGains>
             <Social>2</Social>
             <Intellectual>2</Intellectual>
@@ -226,7 +226,7 @@
         <slot>Adulthood</slot>
         <title>Museum Guide</title>
         <titleShort>Museum Guide</titleShort>
-        <description>Led tours at the city museum, sharing stories of history and culture with visitors. Developed public speaking skills and a passion for education.</description>
+        <description>Gave tours at the city museum, telling schoolchildren the approved version of Chinese history.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>1</Intellectual>
@@ -249,7 +249,7 @@
         <slot>Adulthood</slot>
         <title>Postal Worker</title>
         <titleShort>Postal Worker</titleShort>
-        <description>Delivered letters and packages across the city, braving air raids and blackouts. Learned the value of perseverance and community connection.</description>
+        <description>Delivered mail across the city, including the letters from the front that families dreaded.</description>
         <skillGains>
             <Social>2</Social>
             <Intellectual>1</Intellectual>
@@ -272,7 +272,7 @@
         <slot>Adulthood</slot>
         <title>Street Sweeper</title>
         <titleShort>Street Sweeper</titleShort>
-        <description>Kept city streets clean and clear, even during air raid debris and ration shortages. Developed a strong work ethic and pride in public service.</description>
+        <description>Swept the streets every morning, rubble from the air raids included.</description>
         <skillGains>
             <Plants>1</Plants>
             <Construction>2</Construction>
@@ -295,7 +295,7 @@
         <slot>Adulthood</slot>
         <title>Textile Worker</title>
         <titleShort>Textile Worker</titleShort>
-        <description>Produced uniforms and blankets for soldiers and civilians, working long hours at the loom. Learned patience, precision, and the importance of teamwork.</description>
+        <description>Worked a loom twelve hours a day making uniforms and blankets for the army.</description>
         <skillGains>
             <Artistic>1</Artistic>
             <Construction>2</Construction>
@@ -318,7 +318,7 @@
         <slot>Adulthood</slot>
         <title>News Reporter</title>
         <titleShort>Reporter</titleShort>
-        <description>Reported on local events and war news, spreading Party-approved stories and keeping citizens informed. Skilled in writing, interviewing, and public speaking.</description>
+        <description>Wrote war news for a city paper. Every story passed through a Party censor before it ran.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -341,7 +341,7 @@
         <slot>Adulthood</slot>
         <title>Restaurant Cook</title>
         <titleShort>Cook</titleShort>
-        <description>Prepared meals for hungry workers and soldiers, making the most of rationed ingredients. Developed creativity in the kitchen and a reputation for hearty, comforting food.</description>
+        <description>Cooked noodles and dumplings for factory workers and soldiers, stretching rationed flour as far as it would go.</description>
         <skillGains>
             <Cooking>3</Cooking>
             <Social>1</Social>
@@ -364,7 +364,7 @@
         <slot>Adulthood</slot>
         <title>State Hospital Nurse</title>
         <titleShort>Nurse</titleShort>
-        <description>Cared for wounded civilians and soldiers in crowded hospitals, working long shifts during air raids. Skilled in first aid, compassion, and crisis management.</description>
+        <description>Nursed wounded soldiers and civilians in an overcrowded state hospital, often through air raids.</description>
         <skillGains>
             <Medicine>3</Medicine>
             <Social>2</Social>
@@ -387,7 +387,7 @@
         <slot>Adulthood</slot>
         <title>State Schoolchild</title>
         <titleShort>Schoolchild</titleShort>
-        <description>Grew up attending state-run schools, learning Party slogans and practicing air raid drills. Quick to memorize lessons and eager to please teachers.</description>
+        <description>Went to a state school, learned the Party slogans by heart and ran the air raid drills without being told.</description>
         <skillGains>
             <Intellectual>2</Intellectual>
             <Social>1</Social>
@@ -410,7 +410,7 @@
         <slot>Adulthood</slot>
         <title>Apartment Caretaker</title>
         <titleShort>Caretaker</titleShort>
-        <description>Maintained communal housing blocks, fixing leaks and keeping the lights on during blackouts. Learned practical skills and the art of neighborly cooperation.</description>
+        <description>Looked after a communal housing block, fixing leaks and keeping the lights on during blackouts.</description>
         <skillGains>
             <Construction>2</Construction>
             <Social>2</Social>
@@ -433,7 +433,7 @@
         <slot>Adulthood</slot>
         <title>Local Party Official</title>
         <titleShort>Party Official</titleShort>
-        <description>Oversaw neighborhood meetings and enforced Party policies. Skilled in persuasion, organization, and keeping the community loyal to the state.</description>
+        <description>Ran the neighborhood Party meetings and kept a list of who didn't attend.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -456,7 +456,7 @@
         <slot>Adulthood</slot>
         <title>City Gardener</title>
         <titleShort>Gardener</titleShort>
-        <description>Tended public parks and rooftop gardens, growing food and flowers for the community. Developed patience, a green thumb, and pride in beautifying the city.</description>
+        <description>Grew vegetables in public parks and on rooftops once the war made every patch of soil count.</description>
         <skillGains>
             <Plants>3</Plants>
             <Artistic>1</Artistic>
@@ -479,7 +479,7 @@
         <slot>Adulthood</slot>
         <title>Collective Farm Worker</title>
         <titleShort>Farm Worker</titleShort>
-        <description>Tended rice paddies and vegetable fields for the collective, working long hours to feed the nation and the army. Learned resilience and the value of cooperation.</description>
+        <description>Worked the rice paddies of a collective farm to feed the cities and the army. Long days and short rations.</description>
         <skillGains>
             <Plants>3</Plants>
             <Social>1</Social>
@@ -502,7 +502,7 @@
         <slot>Adulthood</slot>
         <title>Street Vendor</title>
         <titleShort>Vendor</titleShort>
-        <description>Sold steamed buns and tea in the bustling city streets, trading news and rumors with customers and soldiers. Developed a sharp wit and a knack for negotiation.</description>
+        <description>Sold steamed buns and tea from a street cart and picked up more news from customers than from the radio.</description>
         <skillGains>
             <Social>3</Social>
             <Cooking>2</Cooking>
@@ -525,7 +525,7 @@
         <slot>Adulthood</slot>
         <title>Utility Worker</title>
         <titleShort>Utility Worker</titleShort>
-        <description>Maintained power lines and water pipes in the city, keeping essential services running during air raids and blackouts. Skilled in repairs and crisis management.</description>
+        <description>Repaired power lines and water mains, usually right after an air raid had broken them.</description>
         <skillGains>
             <Construction>3</Construction>
             <Intellectual>1</Intellectual>
@@ -548,7 +548,7 @@
         <slot>Adulthood</slot>
         <title>State Entertainer</title>
         <titleShort>Entertainer</titleShort>
-        <description>Performed patriotic songs and operas for citizens and soldiers, boosting morale and spreading Party messages. Talented in music and public speaking.</description>
+        <description>Toured with a state troupe, singing for soldiers at the front and workers in the factories.</description>
         <skillGains>
             <Artistic>3</Artistic>
             <Social>2</Social>
@@ -571,7 +571,7 @@
         <slot>Adulthood</slot>
         <title>Black Market Trader</title>
         <titleShort>Trader</titleShort>
-        <description>Operated in the shadows, trading rationed goods and forbidden items. Learned caution, secrecy, and the art of making deals under the watchful eyes of the state.</description>
+        <description>Sold ration cards, cigarettes and foreign radios on the black market. Never stayed in one place long.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -594,7 +594,7 @@
         <slot>Adulthood</slot>
         <title>PLA Munitions Factory Worker</title>
         <titleShort>Factory Worker</titleShort>
-        <description>Worked long shifts assembling rifles and power cells for the war effort. Learned discipline, efficiency, and the importance of loyalty to the state.</description>
+        <description>Assembled rifles and power cells in a munitions plant, ten hours a day, every day of the war.</description>
         <skillGains>
             <Construction>3</Construction>
             <Intellectual>1</Intellectual>
@@ -617,7 +617,7 @@
         <slot>Adulthood</slot>
         <title>Propaganda Artist</title>
         <titleShort>Artist</titleShort>
-        <description>Created stirring posters and patriotic murals, inspiring citizens to support the war and fear the American invaders. Talented in art and persuasion.</description>
+        <description>Painted war posters and murals showing brave PLA soldiers and cowardly Americans.</description>
         <skillGains>
             <Artistic>3</Artistic>
             <Social>1</Social>
@@ -640,7 +640,7 @@
         <slot>Adulthood</slot>
         <title>State Hospital Doctor</title>
         <titleShort>Doctor</titleShort>
-        <description>Practiced medicine in a crowded city hospital, treating wounds and radiation sickness. Dedicated to public health and the Party’s ideals.</description>
+        <description>Treated burns, wounds and radiation sickness in an overrun city hospital.</description>
         <skillGains>
             <Medicine>5</Medicine>
             <Intellectual>2</Intellectual>
@@ -663,7 +663,7 @@
         <slot>Adulthood</slot>
         <title>State School Teacher</title>
         <titleShort>Teacher</titleShort>
-        <description>Taught children about science, history, and the virtues of the People’s Republic. Led air raid drills and encouraged vigilance against foreign spies.</description>
+        <description>Taught science and history at a state school, and taught children to report anyone who talked like a spy.</description>
         <skillGains>
             <Intellectual>3</Intellectual>
             <Social>2</Social>
@@ -686,7 +686,7 @@
         <slot>Adulthood</slot>
         <title>State Engineer</title>
         <titleShort>Engineer</titleShort>
-        <description>Designed and maintained infrastructure for the war effort, from power plants to bunkers. Analytical and inventive, loyal to the Party’s vision.</description>
+        <description>Designed bunkers, bridges and power plants for the war effort. Good with numbers, careful with opinions.</description>
         <skillGains>
             <Construction>4</Construction>
             <Intellectual>2</Intellectual>
@@ -709,7 +709,7 @@
         <slot>Adulthood</slot>
         <title>State Radio Host</title>
         <titleShort>Radio Host</titleShort>
-        <description>Broadcast patriotic news and war bulletins, keeping citizens informed and motivated. Skilled in public speaking and propaganda.</description>
+        <description>Read the war bulletins on state radio every evening, with a voice the whole country knew.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -732,7 +732,7 @@
         <slot>Adulthood</slot>
         <title>State Police Officer</title>
         <titleShort>Police</titleShort>
-        <description>Patrolled city streets, enforcing order and rooting out dissent. Trained in investigation, negotiation, and self-defense.</description>
+        <description>Walked a beat in the city, checking papers and breaking up anything that looked like dissent.</description>
         <skillGains>
             <Shooting>2</Shooting>
             <Social>2</Social>
@@ -755,7 +755,7 @@
         <slot>Adulthood</slot>
         <title>State Homemaker</title>
         <titleShort>Homemaker</titleShort>
-        <description>Managed a household, raised children, and kept the family safe during air raids. Skilled in cooking, cleaning, and rationing supplies.</description>
+        <description>Raised a family on ration cards and got everyone to the shelter when the sirens sounded.</description>
         <skillGains>
             <Cooking>3</Cooking>
             <Social>1</Social>
@@ -778,7 +778,7 @@
         <slot>Adulthood</slot>
         <title>State University Student</title>
         <titleShort>Student</titleShort>
-        <description>Attended university, studying engineering or medicine to serve the Republic. Quick to learn, but inexperienced in the realities of war.</description>
+        <description>Studied engineering at a state university until the war started calling up students.</description>
         <skillGains>
             <Intellectual>2</Intellectual>
         </skillGains>
@@ -800,7 +800,7 @@
         <slot>Adulthood</slot>
         <title>Market Vendor</title>
         <titleShort>Vendor</titleShort>
-        <description>Sold food and supplies in the city market, bartering with neighbors and soldiers alike. Developed strong communication skills and a knack for persuasion.</description>
+        <description>Ran a stall in the city market and could haggle a soldier out of his last ration coupon.</description>
         <skillGains>
             <Social>3</Social>
         </skillGains>
@@ -824,7 +824,7 @@
         <slot>Adulthood</slot>
         <title>Forward Observer</title>
         <titleShort>Observer</titleShort>
-        <description>Directed artillery and air strikes from the front lines, relaying coordinates under fire. Trained in reconnaissance, radio operation, and survival in hostile territory.</description>
+        <description>Crept up to the American lines with a radio and called artillery down on them.</description>
         <skillGains>
             <Intellectual>3</Intellectual>
             <Shooting>2</Shooting>
@@ -847,7 +847,7 @@
         <slot>Adulthood</slot>
         <title>Combat Cook</title>
         <titleShort>Cook</titleShort>
-        <description>Prepared hot meals for troops in the field, often under bombardment. Learned to improvise with rations and keep morale high with a warm bowl of soup.</description>
+        <description>Cooked rice and soup for troops in the field, sometimes under shellfire.</description>
         <skillGains>
             <Cooking>3</Cooking>
             <Social>1</Social>
@@ -870,7 +870,7 @@
         <slot>Adulthood</slot>
         <title>Psychological Warfare Operative</title>
         <titleShort>PsyOps</titleShort>
-        <description>Spread propaganda and misinformation to demoralize enemy troops and sway civilians. Skilled in persuasion, deception, and psychological tactics.</description>
+        <description>Wrote leaflets and loudspeaker broadcasts meant to make American soldiers give up.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -893,7 +893,7 @@
         <slot>Adulthood</slot>
         <title>Field Engineer</title>
         <titleShort>Field Engineer</titleShort>
-        <description>Repaired vehicles, weapons, and communications equipment on the battlefield. Adapted quickly to changing conditions and resource shortages.</description>
+        <description>Fixed trucks, rifles and radios at the front with whatever parts were left.</description>
         <skillGains>
             <Construction>3</Construction>
             <Intellectual>2</Intellectual>
@@ -916,7 +916,7 @@
         <slot>Adulthood</slot>
         <title>Battlefield Medic</title>
         <titleShort>Medic</titleShort>
-        <description>Rushed into danger to treat wounded soldiers under fire, often improvising with limited supplies. Trained in trauma care and evacuation procedures.</description>
+        <description>Crawled out under fire to drag wounded comrades back to cover. Ran out of bandages often.</description>
         <skillGains>
             <Medicine>4</Medicine>
             <Intellectual>2</Intellectual>
@@ -939,7 +939,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Artillery Crew</title>
         <titleShort>Artillery Crew</titleShort>
-        <description>Operated heavy artillery batteries, bombarding enemy positions from afar. Skilled in teamwork, calculation, and surviving counter-battery fire in the war’s fiercest battles.</description>
+        <description>Crewed a heavy gun during the worst battles of the war. Still can't hear well on the left side.</description>
         <skillGains>
             <Shooting>3</Shooting>
             <Intellectual>2</Intellectual>
@@ -963,7 +963,7 @@
         <slot>Adulthood</slot>
         <title>Anti-Power Armor Specialist</title>
         <titleShort>Anti-Armor Specialist</titleShort>
-        <description>Trained to counter American T-51b power armor units, using specialized weapons and tactics. Experienced in urban ambushes and sabotage missions.</description>
+        <description>Trained to kill American power armor. Set ambushes in ruined streets and aimed for the joints.</description>
         <skillGains>
             <Shooting>4</Shooting>
             <Intellectual>2</Intellectual>
@@ -986,7 +986,7 @@
         <slot>Adulthood</slot>
         <title>Chemical Warfare Trooper</title>
         <titleShort>Chem Trooper</titleShort>
-        <description>Deployed chemical agents and defended against gas attacks in the trenches. Trained in hazardous environments and emergency medical response.</description>
+        <description>Fought in a chemical warfare unit, in a gas mask more often than not.</description>
         <skillGains>
             <Medicine>2</Medicine>
             <Shooting>2</Shooting>
@@ -1010,7 +1010,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Sapper</title>
         <titleShort>Sapper</titleShort>
-        <description>Specialized in demolitions and mine-laying, clearing obstacles and sabotaging enemy fortifications. Courageous and skilled in explosives under fire.</description>
+        <description>Laid mines and blew up American fortifications. Has all ten fingers, somehow.</description>
         <skillGains>
             <Construction>3</Construction>
             <Intellectual>2</Intellectual>
@@ -1034,7 +1034,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Infantry</title>
         <titleShort>Infantry</titleShort>
-        <description>Served as a foot soldier in the People’s Liberation Army during the brutal Sino-American War. Fought in the frozen wastes of Alaska and the ruins of Shanghai, surviving on discipline and propaganda.</description>
+        <description>PLA infantry in the Sino-American War. Fought in the Alaskan snow and survived on rice, discipline and slogans.</description>
         <skillGains>
             <Shooting>5</Shooting>
             <Melee>2</Melee>
@@ -1057,7 +1057,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Officer</title>
         <titleShort>Officer</titleShort>
-        <description>Led squads through the chaos of the Sino-American War, enforcing loyalty and discipline. Experienced in urban combat and countering American power armor assaults.</description>
+        <description>Led a PLA platoon against American power armor. Kept the soldiers in line with a whistle and a pistol.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>4</Intellectual>
@@ -1080,7 +1080,7 @@
         <slot>Adulthood</slot>
         <title>Chinese Stealth Trooper</title>
         <titleShort>Stealth Trooper</titleShort>
-        <description>Elite infiltrator equipped with prototype stealth suits, trained for sabotage and assassination behind enemy lines. Feared by American GIs and legendary in the propaganda reels.</description>
+        <description>Crimson Dragoon. Slipped behind American lines in a stealth suit for sabotage and assassination. GIs told stories about them.</description>
         <skillGains>
             <Shooting>5</Shooting>
             <Melee>4</Melee>
@@ -1104,7 +1104,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Field Medic</title>
         <titleShort>Field Medic</titleShort>
-        <description>Provided emergency care to wounded comrades in the trenches and bombed-out cities. Trained in battlefield medicine and chemical warfare survival.</description>
+        <description>Treated wounded comrades in trenches and bombed-out cities, gas attacks included.</description>
         <skillGains>
             <Medicine>5</Medicine>
             <Intellectual>2</Intellectual>
@@ -1127,7 +1127,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Combat Engineer</title>
         <titleShort>Engineer</titleShort>
-        <description>Built fortifications and sabotaged enemy supply lines during the war. Specialized in explosives, field repairs, and tunnel warfare beneath the battlefields.</description>
+        <description>Dug tunnels and bunkers under the front lines and blew up American supply routes.</description>
         <skillGains>
             <Construction>5</Construction>
             <Intellectual>2</Intellectual>
@@ -1150,7 +1150,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Military Police</title>
         <titleShort>Military Police</titleShort>
-        <description>Maintained order and discipline among troops, rooting out spies and enforcing martial law. Skilled in interrogation and close-quarters combat.</description>
+        <description>Military police. Caught deserters, questioned suspected spies and kept the rear areas quiet.</description>
         <skillGains>
             <Social>2</Social>
             <Melee>3</Melee>
@@ -1173,7 +1173,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Scout</title>
         <titleShort>Scout</titleShort>
-        <description>Operated ahead of the main force, gathering intelligence on American troop movements and power armor deployments. Trained in stealth, navigation, and survival in hostile territory.</description>
+        <description>Scouted ahead of PLA columns to report American troop movements and power armor positions.</description>
         <skillGains>
             <Shooting>4</Shooting>
             <Intellectual>2</Intellectual>
@@ -1196,7 +1196,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Radio Operator</title>
         <titleShort>Radio Operator</titleShort>
-        <description>Kept units connected during the chaos of battle, relaying orders and calling for artillery strikes. Skilled in encryption and countering American electronic warfare.</description>
+        <description>Carried the radio for a PLA company and called in artillery. Knew the American jamming tricks by heart.</description>
         <skillGains>
             <Intellectual>3</Intellectual>
             <Shooting>2</Shooting>
@@ -1219,7 +1219,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Conscriptee</title>
         <titleShort>Conscriptee</titleShort>
-        <description>Drafted into the PLA as the war escalated, given basic training before being sent to the front. Experience marked by propaganda, fear, and the struggle to survive the American advance.</description>
+        <description>Conscripted when the war turned bad, given a rifle and a few weeks of training, and sent north.</description>
         <skillGains>
             <Shooting>3</Shooting>
             <Melee>1</Melee>
@@ -1242,7 +1242,7 @@
         <slot>Adulthood</slot>
         <title>Sino-American War Tank Crew</title>
         <titleShort>Tank Crew</titleShort>
-        <description>Operated and maintained tanks in the PLA armored divisions, facing American Vertibirds and power armor on the battlefield. Skilled in teamwork, mechanics, and armored warfare.</description>
+        <description>Crewed a tank in a PLA armored division. Feared Vertibirds more than anything on the ground.</description>
         <skillGains>
             <Construction>2</Construction>
             <Shooting>2</Shooting>
@@ -1270,7 +1270,7 @@
         <slot>Childhood</slot>
         <title>Kitchen Helper</title>
         <titleShort>Kitchen Helper</titleShort>
-        <description>Assisted family members in preparing meals during rationing, learning basic cooking and the importance of sharing. Developed patience and a sense of responsibility.</description>
+        <description>Helped in the kitchen during rationing and learned to make a meal out of very little.</description>
         <skillGains>
             <Cooking>1</Cooking>
             <Social>1</Social>
@@ -1290,7 +1290,7 @@
         <slot>Childhood</slot>
         <title>Propaganda Poster Artist</title>
         <titleShort>Poster Artist</titleShort>
-        <description>Drew patriotic posters for school contests, inspired by Party slogans and war heroes. Developed artistic skill and a sense of national pride.</description>
+        <description>Drew war posters for school contests and won a red ribbon once.</description>
         <skillGains>
             <Artistic>2</Artistic>
         </skillGains>
@@ -1309,7 +1309,7 @@
         <slot>Childhood</slot>
         <title>Young Radio Listener</title>
         <titleShort>Radio Listener</titleShort>
-        <description>Spent evenings listening to state broadcasts and war news with family. Learned to follow current events and discuss them with friends.</description>
+        <description>Sat by the radio every evening for the war news, then argued about it at school the next day.</description>
         <skillGains>
             <Intellectual>1</Intellectual>
             <Social>1</Social>
@@ -1329,7 +1329,7 @@
         <slot>Childhood</slot>
         <title>Air Raid Drill Leader</title>
         <titleShort>Drill Leader</titleShort>
-        <description>Helped organize air raid drills at school, guiding classmates to shelters and keeping spirits high. Developed leadership and crisis management skills.</description>
+        <description>Was put in charge of the air raid drills at school and took the job very seriously.</description>
         <skillGains>
             <Social>2</Social>
             <Intellectual>1</Intellectual>
@@ -1349,7 +1349,7 @@
         <slot>Childhood</slot>
         <title>Market Runner</title>
         <titleShort>Market Runner</titleShort>
-        <description>Ran errands for family and neighbors in the busy city market, learning to navigate crowds and barter for supplies. Developed resourcefulness and people skills.</description>
+        <description>Ran errands through the city market for half the neighborhood and learned to haggle at eight years old.</description>
         <skillGains>
             <Social>2</Social>
         </skillGains>
@@ -1368,7 +1368,7 @@
         <slot>Childhood</slot>
         <title>Rooftop Farmer</title>
         <titleShort>Rooftop Farmer</titleShort>
-        <description>Helped grow beans and greens on the rooftop garden, learning about plants and teamwork. Developed patience and a love for fresh food.</description>
+        <description>Grew beans and greens in boxes on the roof of the family's apartment block.</description>
         <skillGains>
             <Plants>2</Plants>
         </skillGains>
@@ -1387,7 +1387,7 @@
         <slot>Childhood</slot>
         <title>Red Star Young Pioneer</title>
         <titleShort>Pioneer</titleShort>
-        <description>Joined the Young Pioneers, learning Party songs, marching in parades, and practicing air raid drills. Developed discipline and pride in serving the Republic.</description>
+        <description>Wore the red scarf of the Young Pioneers, marched in parades and knew every Party song.</description>
         <skillGains>
             <Social>2</Social>
             <Intellectual>1</Intellectual>
@@ -1407,7 +1407,7 @@
         <slot>Childhood</slot>
         <title>City Schoolchild</title>
         <titleShort>Schoolchild</titleShort>
-        <description>Attended crowded city schools, memorizing Party slogans and practicing duck-and-cover drills. Quick to learn and eager to please teachers.</description>
+        <description>Sat in a class of sixty, memorized slogans and practiced hiding under desks.</description>
         <skillGains>
             <Intellectual>2</Intellectual>
             <Social>1</Social>
@@ -1427,7 +1427,7 @@
         <slot>Childhood</slot>
         <title>Rooftop Gardener</title>
         <titleShort>Gardener</titleShort>
-        <description>Helped parents tend rooftop vegetable gardens, learning patience and the basics of growing food in the city. Developed a green thumb and a love for nature.</description>
+        <description>Helped the family keep a vegetable garden on the roof. Liked the quiet up there.</description>
         <skillGains>
             <Plants>2</Plants>
         </skillGains>
@@ -1446,7 +1446,7 @@
         <slot>Childhood</slot>
         <title>Street Performer</title>
         <titleShort>Performer</titleShort>
-        <description>Learned to sing and dance for coins in busy city squares, entertaining neighbors and soldiers. Developed confidence and a flair for the dramatic.</description>
+        <description>Sang and danced for coins in the city squares, mostly for soldiers on leave.</description>
         <skillGains>
             <Artistic>2</Artistic>
             <Social>1</Social>
@@ -1466,7 +1466,7 @@
         <slot>Childhood</slot>
         <title>Market Helper</title>
         <titleShort>Market Helper</titleShort>
-        <description>Spent weekends helping family sell food at the local market, learning to count change and greet customers. Developed a strong work ethic and people skills.</description>
+        <description>Worked the family market stall on weekends, counting change and calling out prices.</description>
         <skillGains>
             <Social>2</Social>
         </skillGains>
@@ -1485,7 +1485,7 @@
         <slot>Childhood</slot>
         <title>Mechanic's Apprentice</title>
         <titleShort>Apprentice</titleShort>
-        <description>Helped fix bicycles and scooters in the family shop, learning the basics of tools and repairs. Developed curiosity and practical skills.</description>
+        <description>Grew up in the family repair shop fixing bicycles and scooters.</description>
         <skillGains>
             <Construction>2</Construction>
         </skillGains>
@@ -1504,7 +1504,7 @@
         <slot>Childhood</slot>
         <title>Bookstore Reader</title>
         <titleShort>Reader</titleShort>
-        <description>Spent afternoons in the local bookstore, reading adventure stories and Party pamphlets. Developed a love for learning and imagination.</description>
+        <description>Read adventure stories in the back of the bookstore until the owner chased them out.</description>
         <skillGains>
             <Intellectual>2</Intellectual>
         </skillGains>
@@ -1523,7 +1523,7 @@
         <slot>Childhood</slot>
         <title>Textile Helper</title>
         <titleShort>Textile Helper</titleShort>
-        <description>Assisted family members in sewing uniforms and blankets, learning patience and the basics of handiwork. Developed creativity and teamwork.</description>
+        <description>Helped the family sew uniforms and blankets for the army, mostly by threading needles.</description>
         <skillGains>
             <Artistic>1</Artistic>
             <Construction>1</Construction>
@@ -1543,7 +1543,7 @@
         <slot>Childhood</slot>
         <title>Museum Explorer</title>
         <titleShort>Explorer</titleShort>
-        <description>Visited the city museum with family, fascinated by ancient artifacts and war exhibits. Developed curiosity and a love for history.</description>
+        <description>Loved the city museum, especially the old swords and the war exhibits.</description>
         <skillGains>
             <Intellectual>1</Intellectual>
             <Social>1</Social>
@@ -1563,7 +1563,7 @@
         <slot>Childhood</slot>
         <title>Apartment Helper</title>
         <titleShort>Helper</titleShort>
-        <description>Helped neighbors with chores in the communal housing block, learning cooperation and responsibility. Developed practical skills and a sense of community.</description>
+        <description>Carried water and coal for the old neighbors in the housing block.</description>
         <skillGains>
             <Social>2</Social>
             <Construction>1</Construction>

@@ -30,8 +30,7 @@
             <li>FCP_Apparel_PRC_Officer_Cap</li>
         </apparelRequired>
         <weaponTags>
-            <li>Autopistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Pistol</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -56,8 +55,7 @@
             <li>FCP_Apparel_PRC_Ushanka</li>
         </apparelRequired>
         <weaponTags>
-            <li>Autopistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Pistol</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -85,8 +83,7 @@
             <li>FCP_Apparel_PRC_Naval_Cap</li>
         </apparelRequired>
         <weaponTags>
-            <li>Autopistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Chinese_Pistol</li>
+            <li>FCP_Weapon_PRC_Xuanlong_Pistol</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>

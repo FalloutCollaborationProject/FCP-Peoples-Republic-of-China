@@ -9,7 +9,7 @@
 		<defName>FCP_Hediff_PRC_Stealth_System</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<label>stealth field emitter</label>
-		<description>An integrated stealth field system built into Chinese stealth armor. This advanced pre-war technology provides the wearer with active camouflage capabilities through a network of light-bending projectors woven into the suit's fabric.</description>
+		<description>The suit's stealth field is running. Light bends around the wearer and they are very hard to see.</description>
 		<defaultLabelColor>(0.7, 0.2, 0.2)</defaultLabelColor>
 		<isBad>false</isBad>
 		<comps>

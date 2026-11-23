@@ -8,7 +8,7 @@
     <FactionDef ParentName="FactionBase">
         <defName>FCP_Faction_PRC</defName>
         <label>People's Republic of China</label>
-        <description>Founded on ideals of collectivism, harmony, and technological advancement, the People's Republic of China is a nation of bustling cities, rich cultural heritage, and a strong sense of community. Beneath the surface, however, growing censorship, state control, and military expansion shape daily life. Citizens enjoy rapid modernization, vibrant traditions, and national pride, even as the specter of international conflict looms ever closer.</description>
+        <description>The People's Republic of China, ten years into its war with America. Its stealth soldiers and submarines have kept the Americans guessing, and the Party keeps everyone else in line.</description>
         <royalTitleTags>
             <li>FCP_Title_PRC</li>
         </royalTitleTags>
@@ -29,6 +29,9 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Supreme Leader</leaderTitle>
+        <fixedLeaderKinds>
+            <li>FCP_Pawnkind_PRC_General</li>
+        </fixedLeaderKinds>
         <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
         <techLevel>Industrial</techLevel>
         <fixedName>People's Republic of China</fixedName>
@@ -41,7 +44,7 @@
 
         <fixedIdeo>true</fixedIdeo>
         <ideoName>Year of the Dragon</ideoName>
-        <ideoDescription>The Year of the Dragon ideology values national unity, collective effort, and technological progress. It encourages loyalty to the state, respect for tradition, and pride in cultural heritage. Citizens are expected to work together for the good of the nation, maintain social harmony, and embrace innovation, believing that unity and determination will bring prosperity and strength.</ideoDescription>
+        <ideoDescription>The nation comes first. Work for the collective, honor the Party, and China will outlast its enemies.</ideoDescription>
         <styles>
             <li>FCP_Style_Chinese</li>
             <!--<li MayRequire="Ludeon.RimWorld.Ideology">Morbid</li>-->
@@ -243,6 +246,7 @@
             <li Class="FCP.Currencies.CurrencyReplacement">
                 <currency>FCP_Currency_PRC_Yuan</currency>
             </li>
+            <li Class="FCP.Factions.FactionExtension_BaselinerOnly" />
             <!-- Settlement placement -->
             <li Class="FCP.Factions.FactionExtension_SettlementControl">
                 <allowedBiomes>

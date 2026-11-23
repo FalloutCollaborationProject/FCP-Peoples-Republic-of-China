@@ -14,7 +14,7 @@
         <stages>
             <li>
                 <label>turned in a spy</label>
-                <description>We exposed an enemy agent and they have been taken into custody by state security forces. The People's Republic is safer because of our vigilance.</description>
+                <description>We caught an enemy agent and handed them over to state security. Good work.</description>
                 <baseMoodEffect>2</baseMoodEffect>
             </li>
         </stages>

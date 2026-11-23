@@ -12,7 +12,7 @@
 	<ThingDef ParentName="FCP_Hat_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Army_Cap</defName>
 		<label>Chinese army cap</label>
-		<description>A simple red cap bearing the golden star emblem of the People's Republic of China. This practical headwear is standard issue for soldiers and low-ranking military personnel of the People's Liberation Army. The bright red fabric and prominent star design display allegiance to the state while providing basic protection from sun and light rain.</description>
+		<description>A red PLA field cap with a gold star on the front.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -63,6 +63,13 @@
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
 		</tradeTags>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Officer Cap -->
@@ -70,7 +77,7 @@
 	<ThingDef ParentName="FCP_Hat_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Officer_Cap</defName>
 		<label>Chinese officer cap</label>
-		<description>A peaked service cap bearing the golden star emblem of the People's Republic of China. This formal headwear is worn by officers and high-ranking officials of the Chinese military. The rigid design and prominent insignia command respect and denote authority, making it a symbol of leadership within the ranks.</description>
+		<description>A PLA officer's peaked cap with a gold star badge.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -119,10 +126,20 @@
 			<li Class="FCP.Core.CompProperties_LabelColored">
 				<rarity>Rare</rarity>
 			</li>
+			<li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+				<avoidBelowTempC>0</avoidBelowTempC>
+			</li>
 		</comps>
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
 		</tradeTags>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Ushanka -->
@@ -130,7 +147,7 @@
 	<ThingDef ParentName="FCP_Hat_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Ushanka</defName>
 		<label>Chinese ushanka</label>
-		<description>A fur-lined winter cap featuring the iconic red star of the People's Republic of China. This warm ushanka is standard issue for Chinese military personnel operating in cold climates. The ear flaps provide excellent protection against frostbite, while the red exterior proudly displays allegiance to the state.</description>
+		<description>A fur ushanka with a red star badge, issued to PLA troops in cold climates. Pull the ear flaps down and the wind stops mattering.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -167,6 +184,7 @@
 			<tags>
 				<li>FCP_PRC_Soldier</li>
 				<li>FCP_PRC_Winter</li>
+				<li>FCP_PRC_Officer</li>
 			</tags>
 			<defaultOutfitTags>
 				<li>Soldier</li>
@@ -184,6 +202,13 @@
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
 		</tradeTags>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!--___ Advanced Equipment ___-->
@@ -193,7 +218,7 @@
 	<ThingDef ParentName="FCP_Armor_Helmet_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Stealth_Helmet</defName>
 		<label>Chinese stealth helmet</label>
-		<description>An advanced tactical helmet integrated with Chinese stealth technology. This sleek helmet features a reinforced visor, built-in rebreather, and sensor array. The hermetically sealed design provides protection against environmental hazards and can interface with stealth field systems when worn with compatible armor.</description>
+		<description>The stealth suit's helmet. Sealed, with a rebreather and a visor that ties into the suit's stealth field.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
@@ -248,6 +273,13 @@
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
 		</tradeTags>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Naval Cap -->
@@ -255,7 +287,7 @@
 	<ThingDef ParentName="FCP_Hat_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Naval_Cap</defName>
 		<label>Chinese naval cap</label>
-		<description>A naval service cap worn by submariners and sailors of the People's Liberation Army Navy. This water-resistant cap features the red star emblem and provides protection against ocean spray and harsh weather conditions. The dark navy blue color with red accents is instantly recognizable as belonging to China's naval forces.</description>
+		<description>A navy blue cap with a red star, worn by PLA sailors and submarine crews.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
@@ -308,6 +340,13 @@
 		<tradeTags>
 			<li>FCP_Trade_Tag_PRC_Apparel</li>
 		</tradeTags>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 </Defs>

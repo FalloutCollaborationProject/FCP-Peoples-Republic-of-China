@@ -8,7 +8,7 @@
 	<AbilityDef>
 		<defName>FCP_Ability_PRC_Stealth_Field</defName>
 		<label>stealth field</label>
-		<description>Activate the Chinese stealth suit's advanced cloaking technology to become nearly invisible. The light-bending field distorts the wearer's outline, making them extremely difficult to detect. Lasts for a short duration before requiring a recharge.</description>
+		<description>Turn on the stealth suit's field and fade from sight for a short time. The suit needs to recharge before it can be used again.</description>
 		<iconPath>UI/Abilities/Invisibility</iconPath>
 		<cooldownTicksRange>10800</cooldownTicksRange>
 		<aiCanUse>true</aiCanUse>

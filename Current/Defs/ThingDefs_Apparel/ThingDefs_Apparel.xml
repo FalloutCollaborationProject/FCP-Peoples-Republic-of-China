@@ -12,7 +12,7 @@
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Jumpsuit</defName>
 		<label>Chinese army jumpsuit</label>
-		<description>A practical crimson and gold jumpsuit worn by soldiers and low-ranking military personnel of the People's Liberation Army. The bright red fabric bears the iconic yellow star, symbolizing loyalty to the state. While offering minimal protection, it's designed for comfort during long duty shifts and provides basic insulation against the elements.</description>
+		<description>The red jumpsuit of the People's Liberation Army, with the yellow star on the chest. Comfortable enough for a long shift, but it won't stop much.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -70,6 +70,13 @@
 				<avoidBelowTempC>0</avoidBelowTempC>
 			</li>
 		</comps>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Army Jumpsuit (General) -->
@@ -77,7 +84,7 @@
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Jumpsuit_General</defName>
 		<label>Chinese army general's jumpsuit</label>
-		<description>An officer's variant of the standard Chinese army jumpsuit, featuring additional decorative elements, shoulder boards, and reinforced fabric. Worn by military officers and high-ranking officials of the People's Liberation Army, this uniform commands respect and authority while maintaining the practical design of the standard issue. The added ornamentation and medals boost the wearer's confidence and negotiating presence.</description>
+		<description>The PLA jumpsuit with shoulder boards, braid and a row of medals. People tend to listen to whoever's wearing it.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -136,6 +143,13 @@
 				<rarity>Rare</rarity>
 			</li>
 		</comps>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Army Jumpsuit (Winter) -->
@@ -143,7 +157,7 @@
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Jumpsuit_Winter</defName>
 		<label>Chinese army winter jumpsuit</label>
-		<description>A heavily insulated variant of the standard Chinese army jumpsuit, designed for operations in harsh winter conditions. This padded crimson uniform features a quilted construction with synthetic insulation, fur-lined collar, and reinforced seams. Originally developed for Chinese troops stationed in the frozen northern territories, it provides excellent protection against extreme cold while maintaining the distinctive red and gold color scheme of the People's Republic.</description>
+		<description>A quilted, padded version of the PLA jumpsuit with a fur collar. It was made for the troops sent to Alaska.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
@@ -205,6 +219,13 @@
 				<avoidAboveTempC>0</avoidAboveTempC>
 			</li>
 		</comps>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!--___ Advanced Equipment ___-->
@@ -214,7 +235,7 @@
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Stealth_Suit</defName>
 		<label>Chinese stealth suit</label>
-		<description>A cutting-edge piece of Chinese military technology, this form-fitting stealth suit incorporates advanced light-bending technology and sound-dampening materials. Developed by the People's Liberation Army for covert operations, the suit features a flexible polymer construction with integrated circuitry that provides active camouflage capabilities. Its lightweight design and mobility enhancements make it ideal for infiltration, reconnaissance, and assassination missions. The suit's signature crimson and black color scheme can shift to blend with surroundings when activated.</description>
+		<description>The Crimson Dragoons' stealth suit. A tight black and red bodysuit wired with a field that bends light around the wearer. American soldiers learned to fear it in Alaska.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
@@ -278,6 +299,13 @@
 				<hediff>FCP_Hediff_PRC_Stealth_System</hediff>
 			</li>
 		</comps>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- Chinese Submariner Uniform -->
@@ -285,7 +313,7 @@
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
 		<defName>FCP_Apparel_PRC_Submariner</defName>
 		<label>Chinese submariner uniform</label>
-		<description>A specialized uniform worn by submariners of the People's Liberation Army Navy. This practical ensemble features water-resistant fabrics, reinforced stitching, and multiple sealed pockets designed to protect essential equipment in damp, confined submarine environments. The dark navy and crimson design includes reflective strips for emergency visibility and a high collar for protection against cold ocean winds. While not a full diving suit, it provides basic environmental protection and is valued by sailors, dock workers, and naval personnel.</description>
+		<description>A navy blue uniform for PLA submarine crews, with sealed pockets and a high collar against the wind on deck.</description>
 		<recipeMaker>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
@@ -344,6 +372,13 @@
 				<rarity>Rare</rarity>
 			</li>
 		</comps>
+		<modExtensions>
+			<li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+				<requireFaction>FCP_Faction_PRC</requireFaction>
+				<minimumGoodwill>65</minimumGoodwill>
+				<uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 </Defs>

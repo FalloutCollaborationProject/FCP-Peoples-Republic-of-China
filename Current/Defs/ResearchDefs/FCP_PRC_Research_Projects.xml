@@ -10,14 +10,14 @@
     <ResearchProjectDef>
         <defName>FCP_Research_PRC_Standard_Uniforms</defName>
         <label>Chinese Standard Uniforms</label>
-        <description>Research and develop the various uniforms used by the People's Republic of China's civilian and military personnel, ranging from basic jumpsuits to specialized winter gear. These versatile designs emphasize practicality, durability, and adaptability to harsh conditions.</description>
+        <description>PLA jumpsuits, caps and the padded winter gear issued to troops in the north.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
         <prerequisites>
             <li>ComplexClothing</li>
         </prerequisites>
         <researchViewX>3.00</researchViewX>
-        <researchViewY>1.00</researchViewY>
+        <researchViewY>2.00</researchViewY>
         <tab>FCP_Faction_Research</tab>
     </ResearchProjectDef>
 
@@ -26,15 +26,31 @@
     <ResearchProjectDef>
         <defName>FCP_Research_PRC_Advanced_Equipment</defName>
         <label>Chinese Advanced Equipment</label>
-        <description>Research and develop the advanced technology behind Chinese stealth suits and specialized naval equipment. These cutting-edge designs represent the pinnacle of pre-war Chinese engineering, incorporating stealth technology, environmental protection, and enhanced combat capabilities.</description>
+        <description>Stealth suits for the Crimson Dragoons and uniforms for the submarine fleet.</description>
         <baseCost>1500</baseCost>
         <techLevel>Industrial</techLevel>
         <prerequisites>
             <li>FCP_Research_PRC_Standard_Uniforms</li>
             <li>ComplexFurniture</li>
         </prerequisites>
-        <researchViewX>4.50</researchViewX>
-        <researchViewY>1.00</researchViewY>
+        <researchViewX>4.00</researchViewX>
+        <researchViewY>2.00</researchViewY>
+        <tab>FCP_Faction_Research</tab>
+    </ResearchProjectDef>
+
+    <!-- Chinese Standard Arms -->
+
+    <ResearchProjectDef>
+        <defName>FCP_Research_PRC_Standard_Arms</defName>
+        <label>Chinese Standard Arms</label>
+        <description>Study the Xuanlong service rifle and the officer's sidearm carried by the People's Liberation Army, and set up production for both.</description>
+        <baseCost>1000</baseCost>
+        <techLevel>Industrial</techLevel>
+        <prerequisites>
+            <li>Gunsmithing</li>
+        </prerequisites>
+        <researchViewX>3.00</researchViewX>
+        <researchViewY>2.50</researchViewY>
         <tab>FCP_Faction_Research</tab>
     </ResearchProjectDef>
 
