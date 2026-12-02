@@ -14,6 +14,7 @@
 		<label>Chinese army cap</label>
 		<description>A red PLA field cap with a gold star on the front.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>3</Crafting>
@@ -79,6 +80,7 @@
 		<label>Chinese officer cap</label>
 		<description>A PLA officer's peaked cap with a gold star badge.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>5</Crafting>
@@ -149,6 +151,7 @@
 		<label>Chinese ushanka</label>
 		<description>A fur ushanka with a red star badge, issued to PLA troops in cold climates. Pull the ear flaps down and the wind stops mattering.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -220,6 +223,7 @@
 		<label>Chinese stealth helmet</label>
 		<description>The stealth suit's helmet. Sealed, with a rebreather and a visor that ties into the suit's stealth field.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>8</Crafting>
@@ -289,6 +293,7 @@
 		<label>Chinese naval cap</label>
 		<description>A navy blue cap with a red star, worn by PLA sailors and submarine crews.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>5</Crafting>

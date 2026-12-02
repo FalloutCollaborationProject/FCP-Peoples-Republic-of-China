@@ -14,6 +14,7 @@
 		<label>Chinese army jumpsuit</label>
 		<description>The red jumpsuit of the People's Liberation Army, with the yellow star on the chest. Comfortable enough for a long shift, but it won't stop much.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -86,6 +87,7 @@
 		<label>Chinese army general's jumpsuit</label>
 		<description>The PLA jumpsuit with shoulder boards, braid and a row of medals. People tend to listen to whoever's wearing it.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>6</Crafting>
@@ -159,6 +161,7 @@
 		<label>Chinese army winter jumpsuit</label>
 		<description>A quilted, padded version of the PLA jumpsuit with a fur collar. It was made for the troops sent to Alaska.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Standard_Uniforms</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>5</Crafting>
@@ -237,6 +240,7 @@
 		<label>Chinese stealth suit</label>
 		<description>The Crimson Dragoons' stealth suit. A tight black and red bodysuit wired with a field that bends light around the wearer. American soldiers learned to fear it in Alaska.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>8</Crafting>
@@ -315,6 +319,7 @@
 		<label>Chinese submariner uniform</label>
 		<description>A navy blue uniform for PLA submarine crews, with sealed pockets and a high collar against the wind on deck.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_PRC_Advanced_Equipment</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>6</Crafting>
