@@ -47,6 +47,7 @@
         <defName>FCP_IdeoRole_Party_Leader</defName>
         <label>PRC Party Leader</label>
         <description>The highest authority in the colony. The Party Leader sets policy and decides who can be trusted.</description>
+        <nameMaker>FCP_RoleNameMaker_PRCPartyLeader</nameMaker>
         <iconPath>World/WorldObjects/Expanding/Town</iconPath>
         <roleRequirements>
             <li Class="RoleRequirement_MinSkillAny">
@@ -92,5 +93,14 @@
             </li>
         </roleApparelRequirements>
     </PreceptDef>
+
+    <RulePackDef>
+        <defName>FCP_RoleNameMaker_PRCPartyLeader</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_roleName->PRC Party Leader</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
 
 </Defs>
